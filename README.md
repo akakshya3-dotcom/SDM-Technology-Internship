@@ -25,3 +25,11 @@ at SDM Technology.
 - Name: Akshya G
 - Domain: Front-End Developer
 - Internship: SDM Technology
+## Lighthouse Report
+
+The Semantic HTML page was tested using Google Lighthouse in Chrome DevTools.
+
+- Performance: 100
+- Accessibility: 100
+- Best Practices: 96
+- SEO: 90
